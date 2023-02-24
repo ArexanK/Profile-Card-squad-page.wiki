@@ -16,10 +16,12 @@ Ik heb alle visitekaartje gekoppeld aan hun GitHub pagina. Ik heb een filterfunc
 
 # 🎨Ontwerpen
 
-Wij hebben eerst als groepje na de workshop onderwerpen op geschreven over Exact en Ambigue. Vervolgens heeft iedereen een onderwerp uitgekozen en daar 6 schetsen gemaakt, uiteindelijk heeft iedereen een 1 onderwerp gekozen. Ik heb gekozen voor een squadpage en heb Github nagemaakt. Ik heb een uitgebreide schets gemaakt met filtersysteem. 
+Wij hebben eerst als groepje na de workshop onderwerpen op geschreven over Exact en Ambigue. Vervolgens heeft iedereen een onderwerp uitgekozen en individueel 6 schetsen gemaakt. Ik heb GitHub page nagemaakt met en filterfunctie en zoek functie om alle members op te zoeken vanuit database.
 
 
-(sketches moet ik nog plaatsten)
+![D11A5173-7462-42B1-B0B4-57FA713673A7](https://user-images.githubusercontent.com/94745953/221194795-f718b5a5-2d49-41c0-84cf-6987556492ff.jpeg)
+![FD3B3CD5-9F8F-475F-82A8-EA2A1184D7A4](https://user-images.githubusercontent.com/94745953/221194812-57f37d15-09b7-4450-9a0b-2e65ebff5e52.jpeg)
+
 
 
 
