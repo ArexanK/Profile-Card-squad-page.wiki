@@ -32,13 +32,12 @@ Wij hebben eerst als groepje na de workshop onderwerpen op geschreven over Exact
 
 # 🛠Bouwen
 
-Bouwfase 1:
+# Bouwfase 1:
 
 Ik heb eerst logo met zoek functie en filter functies gemaakt. 
 
-## Index ejs:
+## Index ejs- client site Zoek en Filter functie:
 
-Zoek en filter functie client site:
 ```
 <%- include('./partials/head') %>
 
@@ -63,10 +62,9 @@ Zoek en filter functie client site:
 <%- include('./partials/foot') %>
 ```
 
-Bouwfase 2:
 
-## Node:
-Zoek en filter functie Server site 
+
+## Node serversite Zoek en Filter functie:
 ```
 app.get('/', (request, response) => { // '/' route die je maakt voor een nieuw pagina
   console.log(request.query.squad);
@@ -92,11 +90,49 @@ app.get('/', (request, response) => { // '/' route die je maakt voor een nieuw p
 })
 ```
 
+# Bouwfase 2:
+
+## Cards
+
+# Bouwfase 3: 
+## Visitekaartje info en route naar githubhandle met data van JSON file. 
+```
+<h3>Pinned</h3>
+    <% squad.members.forEach(member => { %>
+    <!--van elk member info uit JSON file halen-->
+    <article>
+      <a href="/members?member=<%= member.id %>">
+        <!--met member id code alle info verzamelen-->
+        <% if (member.avatar) { %>
+        <!--Avatar vanuit Json file halen-->
+        <img
+          src="<%= member.avatar %>"
+          alt="De avatar van <%= member.name %>"
+        />
+        <% }else{ %>
+        <!-- geen avatar dan een placeholder avatar image gebruiken-->
+        <img src="/astro-mona.jpeg" alt="Placeholder avatar" />
+        <% } %>
+
+        <h2><%= member.name %> <%= member.prefix %> <%= member.surname %></h2>
+        <!--member naam prefix en surname uit json file roepen-->
+      </a>
+    </article>
+    <% }) %>
+  ```
+
+
+
+
+
+
 
 
 
 
 
 # 📌Integreren
+Ik heb een cyclic account aangemaakt en gekoppeld aan mijn GitHub, repository squadpage live gezet en link op GitHub gekoppeld. 
 
 # 👥Testen
+Ik heb op de vrijdag tijdens code/design review getest, medestudent hebben issues ingeschoten. 
