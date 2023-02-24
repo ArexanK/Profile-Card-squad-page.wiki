@@ -24,6 +24,8 @@ Wij hebben eerst als groepje na de workshop onderwerpen op geschreven over Exact
 
 ## Breakdown schets
 
+![4E12C797-3CAB-4B8A-9EDB-BA11C9C0D476](https://user-images.githubusercontent.com/94745953/221202967-c3bbd82c-ef0c-499b-90a9-ea0634b0d13c.jpeg)
+![7B13F0A0-4D68-4133-9E4B-31AC3417F4F7](https://user-images.githubusercontent.com/94745953/221202976-8d7dec6d-50c1-4aba-bf74-01d86f926e9e.jpeg)
 
 
 
