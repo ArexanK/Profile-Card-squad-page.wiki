@@ -73,29 +73,14 @@ app.get('/', (request, response) => { // '/' route die je maakt voor een nieuw p
   let orderBy = request.query.orderBy || 'name'; // sorteer op naam functie
   let squadUrl = url + slug + '?orderBy=' + orderBy + '&direction=ASC'; //
 
-  fetchJson(squadUrl).then((data) => {
-    let dataClone = structuredClone(data);
-
-    // 1) als request.query.name bestaat
-    if (request.query.name) {
-      // 2) Filter dan uit de data alle mensen die niet dat deel in hun naam hebben
-      dataClone.squad.members = dataClone.squad.members.filter(function (member) {
-        // 3 zoekfunctie  op naam+ achternaam. (hoofdlettergevoelig in script.js geplaatst)
-        return member.name.includes(request.query.name) || member.surname.includes(request.query.name)
-      })
-    }
-
-    response.render('index', dataClone)
-  });
-})
+ 
 ```
 
 # Bouwfase 2:
-
-## Cards
+## Visitekaartje info en route naar githubhandle met data van JSON file.
 
 # Bouwfase 3: 
-## Visitekaartje info en route naar githubhandle met data van JSON file. 
+ ## Cards
 ```
 <h3>Pinned</h3>
     <% squad.members.forEach(member => { %>
@@ -121,8 +106,25 @@ app.get('/', (request, response) => { // '/' route die je maakt voor een nieuw p
     <% }) %>
   ```
 
+## Node 
 
+```
+ fetchJson(squadUrl).then((data) => {
+    let dataClone = structuredClone(data);
 
+    // 1) als request.query.name bestaat
+    if (request.query.name) {
+      // 2) Filter dan uit de data alle mensen die niet dat deel in hun naam hebben
+      dataClone.squad.members = dataClone.squad.members.filter(function (member) {
+        // 3 zoekfunctie  op naam+ achternaam. (hoofdlettergevoelig in script.js geplaatst)
+        return member.name.includes(request.query.name) || member.surname.includes(request.query.name)
+      })
+    }
+
+    response.render('index', dataClone)
+  });
+})
+```
 
 
 
@@ -135,4 +137,4 @@ app.get('/', (request, response) => { // '/' route die je maakt voor een nieuw p
 Ik heb een cyclic account aangemaakt en gekoppeld aan mijn GitHub, repository squadpage live gezet en link op GitHub gekoppeld. 
 
 # 👥Testen
-Ik heb op de vrijdag tijdens code/design review getest, medestudent hebben issues ingeschoten. 
+Ik heb op de vrijdag tijdens code/design review getest, medestudenten hebben issues ingeschoten. 
