@@ -2,14 +2,15 @@
 
 ## Analysefase 1:
 Voor deze leertaak hebben we een interactieve website gemaakt met gebruik van Node.js.
-Wij hebben alle visitekaartjes van de Squad in een Squadpage geplaatst. Ik heb 3 schetsen gemaakt een 1 design gekozen. Vervolgens heb ik breakdown schets gemaakt en codes bij geschreven. 
+Ik heb alle visitekaartjes van Fdnd in een Squadpage geplaatst. Ik heb 3 schetsen gemaakt een 1 design gekozen. Ik heb gekozen om een Github page te maken waar iedereen visitekaartje met een link naar Github page. 
+Vervolgens heb ik breakdown schets gemaakt en codes bij geschreven. 
 
 ## Analysefase 2:
-Nadat ik design heb afgerond ben ik begonnen met coderen. Ik ben gestart met een simpel design en vervolgens gewerkt aan de server site. 
+Nadat ik design heb afgerond ben ik begonnen met coderen. Ik ben gestart met een simpel design en vervolgens gewerkt aan de server site. Als eerst heb ik de slides van de workshop doorgenomen, en wat meer info online gezocht betreft Node, Express, Ejs, Json-file.  
 
 
 ## Analysefase 3:
-Ik heb alle visitekaartje gekoppeld aan hun GitHub pagina. Ik heb een filterfunctie geplaatst per squad en   een filter in een formulier zoekfunctie, zo kan je iedereen op voornaam zoeken. 
+Ik heb alle visitekaartje gekoppeld aan hun GitHub pagina. Ik heb een filterfunctie geplaatst per squad en  een filter in een formulier zoekfunctie, zo kan je iedereen op voornaam zoeken. 
 
 
 
@@ -21,7 +22,7 @@ Wij hebben eerst als groepje na de workshop onderwerpen op geschreven over Exact
 (sketches moet ik nog plaatsten)
 
 
-![31E0DE17-0C99-4DF0-BF11-FD5B4FCFDD48](https://user-images.githubusercontent.com/94745953/218450310-8358c2bb-bbd1-4237-bce8-03d6bbd4cc4d.jpeg)
+
 
 
 
