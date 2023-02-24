@@ -1,7 +1,16 @@
 # 🔎 Analyseren
 
+## Analysefase 1:
 Voor deze leertaak hebben we een interactieve website gemaakt met gebruik van Node.js.
-Wij hebben alle visitekaartjes van de Squad in een Squadpage geplaatst. Ik heb 3 schetsen gemaakt een 1 design gekozen. Ik ben gegaan voor een namaak van een Github page. Ik heb alle visitekaartje gekoppeld aan hun GitHub pagina. Ik heb een filterfunctie geplaatst per squad en   een filter in een formulier zoekfunctie, zo kan je iedereen op voornaam zoeken. 
+Wij hebben alle visitekaartjes van de Squad in een Squadpage geplaatst. Ik heb 3 schetsen gemaakt een 1 design gekozen. Vervolgens heb ik breakdown schets gemaakt en codes bij geschreven. 
+
+## Analysefase 2:
+Nadat ik design heb afgerond ben ik begonnen met coderen. Ik ben gestart met een simpel design en vervolgens gewerkt aan de server site. 
+
+
+## Analysefase 3:
+Ik heb alle visitekaartje gekoppeld aan hun GitHub pagina. Ik heb een filterfunctie geplaatst per squad en   een filter in een formulier zoekfunctie, zo kan je iedereen op voornaam zoeken. 
+
 
 
 # 🎨Ontwerpen
