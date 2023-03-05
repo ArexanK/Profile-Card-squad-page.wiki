@@ -1,2 +1,2 @@
 # 📌Integreren
-Ik heb een cyclic account aangemaakt en gekoppeld aan mijn GitHub, repository squadpage live gezet en link op GitHub gekoppeld. 
+Ik heb een cyclic account aangemaakt en gekoppeld aan mijn GitHub en een werkende automatisch gegenereerde URL gekregen. 
