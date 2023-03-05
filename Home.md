@@ -1,4 +1,6 @@
-Welkom bij de wiki van profile card squad page FDND
+Welkom bij de wiki van project Squad-page FDND 2023
+
+Hier vindt je hoe het proces is verlopen ⬇️
 
 * 🔎 [Analyseren](https://github.com/ArexanK/Profile-Card-squad-page/wiki/🔎Analyseren)
 * 🎨 [Ontwerpfase](https://github.com/ArexanK/Profile-Card-squad-page/wiki/🎨-Ontwerpfase)
