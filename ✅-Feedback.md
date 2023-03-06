@@ -1,7 +1,5 @@
 # Feedback eigen squadpage:
-
-
-
+[Feedback eigen squadpage issues](https://github.com/ArexanK/Profile-Card-squad-page/issues?q=is%3Aopen+is%3Aissue)
 
 
 
