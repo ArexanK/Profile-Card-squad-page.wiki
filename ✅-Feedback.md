@@ -6,6 +6,8 @@ Tijdens design review heb ik samen met de andere teamleden naar elkaars projecte
 
 
 
+
+
 # Feedback squadpage groepsproject:
 [Squadpage groepsopdracht link](https://github.com/sannevanseeventer/Squadpage-FDND)
 
