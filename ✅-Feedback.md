@@ -1,7 +1,7 @@
 # Feedback eigen squadpage:
 [Feedback eigen squadpage issues](https://github.com/ArexanK/Profile-Card-squad-page/issues?q=is%3Aopen+is%3Aissue)
 
-Tijdens design/code review heb ik samen met de andere teamleden naar elkaars opdracht gekeken. Ik heb via issues en mondelings feedback ontvangen. Ik heb als feedback gekregen 
+Tijdens design review heb ik samen met de andere teamleden naar elkaars projecten gekeken. Ik heb mondeling en via issues feedback ontvangen. Ik heb als feedback gekregen dat design wat netter, de punten waar ik feedback op heb ontvangen kan je terugzien bij de issues, bij de serversite heb ik als feedback gekregen dat zoeken op naam hoofdletter gevoelig is en dat GitHub handle niet naar iedereen GitHub account gaat, hier moet ik nog aantal dingen aan veranderen. 
 
 
 
