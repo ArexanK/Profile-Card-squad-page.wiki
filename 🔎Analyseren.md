@@ -6,8 +6,8 @@ Ik heb alle visitekaartjes van Fdnd in een Squadpage geplaatst. Ik heb 3 schetse
 Vervolgens heb ik breakdown schets gemaakt en codes bij geschreven. 
 
 ## Analysefase 2:
-Nadat ik design heb afgerond ben ik begonnen met coderen. Ik ben gestart met een simpel design en vervolgens gewerkt aan de server site. Als eerst heb ik de slides van de workshop doorgenomen, en wat meer info online gezocht betreft Node, Express, Ejs, Json-file.  
+Nadat ik de design heb afgerond ben ik begonnen met coderen. Ik ben gestart met een simpel design en vervolgens gewerkt aan de server site. Als eerst heb ik de slides van de workshop doorgenomen, en wat meer info online gezocht betreft Node, Express, Ejs, Json.  
 
 
 ## Analysefase 3:
-Ik heb alle visitekaartje gekoppeld aan hun GitHub pagina. Ik heb een filterfunctie geplaatst per squad en  een filter in een formulier zoekfunctie, zo kan je iedereen op voornaam zoeken. 
+Ik heb alle visitekaartje gekoppeld aan hun GitHub pagina. Ik heb een filterfunctie geplaatst per squad en een filter in de formulier als zoekfunctie, zo kan je iedereen op de squadpage op voornaam zoeken. Vervolgens heb ik het project afgerond met mooier maken van de design. 
