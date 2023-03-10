@@ -46,10 +46,9 @@ app.get('/', (request, response) => { // '/' route die je maakt voor een nieuw p
  
 ```
 
-# Bouwfase 2:
-## Visitekaartje info en route naar githubhandle met data van JSON file.
 
-# Bouwfase 3: 
+
+# Bouwfase 2: 
  ## Cards
 ```
 <h3>Pinned</h3>
